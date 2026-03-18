@@ -5583,6 +5583,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8513d5a9e28bf15468db8d3f19b6b6ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1982064376
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1982064377}
+  m_Layer: 0
+  m_Name: RandomPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1982064377
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1982064376}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1983648848
 GameObject:
   m_ObjectHideFlags: 0
@@ -5634,17 +5665,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _parentBlackboard: {fileID: 0}
-  _serializedBlackboard: '{"_variables":{"filthObj":{"_name":"filthObj","_id":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
-    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"wawerObj":{"_name":"wawerObj","_id":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
+  _serializedBlackboard: '{"_variables":{"wawerObj":{"_name":"wawerObj","_id":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
     UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"myTransform":{"_value":1,"_name":"myTransform","_id":"037eee54-853b-46d9-91a1-f33d9ca93bb0","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.Transform,
+    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"filthObjs":{"_value":[],"_name":"filthObjs","_id":"09dfdeba-51c5-45b6-8861-a141a420d044","$type":"NodeCanvas.Framework.Variable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+    mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"filthObj":{"_name":"filthObj","_id":"aa76fbd8-adba-4279-9a2b-3f7c59120644","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
+    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"RandomPos":{"_value":2,"_name":"RandomPos","_id":"7b82434f-6d72-4d0b-8490-899167d3683a","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.Transform,
     UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"}}}'
   _objectReferences:
   - {fileID: 0}
   - {fileID: 1983648852}
+  - {fileID: 1982064377}
   _serializedVariables:
-  - _json: '{"_name":"filthObj","_id":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"}'
-    _references: []
   - _json: '{"_name":"wawerObj","_id":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"}'
     _references: []
@@ -5653,6 +5685,18 @@ MonoBehaviour:
     _references:
     - {fileID: 0}
     - {fileID: 1983648852}
+  - _json: '{"_value":[],"_name":"filthObjs","_id":"09dfdeba-51c5-45b6-8861-a141a420d044","$type":"NodeCanvas.Framework.Variable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+    _references: []
+  - _json: '{"_name":"filthObj","_id":"aa76fbd8-adba-4279-9a2b-3f7c59120644","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"}'
+    _references: []
+  - _json: '{"_value":1,"_name":"RandomPos","_id":"7b82434f-6d72-4d0b-8490-899167d3683a","$type":"NodeCanvas.Framework.Variable`1[[UnityEngine.Transform,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"}'
+    _references:
+    - {fileID: 0}
+    - {fileID: 1982064377}
 --- !u!114 &1983648854
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5666,10 +5710,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _serializedExposedParameters: []
-  _boundGraphSerialization: '{"type":"NodeCanvas.BehaviourTrees.BehaviourTree","nodes":[{"dynamic":true,"_position":{"x":360.3661,"y":250.7613},"$type":"NodeCanvas.BehaviourTrees.Selector","$id":"0"},{"_position":{"x":150.0,"y":385.0},"$type":"NodeCanvas.BehaviourTrees.Selector","$id":"1"},{"_position":{"x":-102.0,"y":478.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"2"},{"_condition":{"valueA":{"_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"valueB":{},"$type":"NodeCanvas.Tasks.Conditions.CheckVariable`1[[UnityEngine.GameObject,
-    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"_position":{"x":-258.0,"y":557.0},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"3"},{"_condition":{"checkType":2,"specifiedTagOnly":true,"objectTag":"Filth","saveGameObjectAs":{"_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"$type":"NodeCanvas.Tasks.Conditions.CheckTrigger_Transform"},"_position":{"x":-96.98523,"y":557.0549},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"4"},{"_position":{"x":216.0,"y":465.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"5"},{"_condition":{"valueA":{"_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"valueB":{},"_invert":true,"$type":"NodeCanvas.Tasks.Conditions.CheckVariable`1[[UnityEngine.GameObject,
-    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"_position":{"x":122.0,"y":561.0},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"6"},{"coolDownTime":{"_value":5.0},"coolingStatus":0,"_position":{"x":281.1501,"y":563.706},"$type":"NodeCanvas.BehaviourTrees.Cooldown","$id":"7"},{"_position":{"x":279.0272,"y":696.0654},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"8"},{"_action":{"target":{"_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"speed":{"_value":2.0},"stopDistance":{"_value":0.1},"waitActionFinish":true,"$type":"NodeCanvas.Tasks.Actions.MoveTowards"},"_position":{"x":-200.9825,"y":805.0765},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"9"},{"_action":{"parent":{"_value":1},"clonePosition":{"_name":"myTransform","_targetVariableID":"037eee54-853b-46d9-91a1-f33d9ca93bb0"},"cloneRotation":{},"saveCloneAs":{"_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"overrideAgent":{"_type":"UnityEngine.Transform","_value":2},"$type":"NodeCanvas.Tasks.Actions.InstantiateGameObject"},"_position":{"x":-82.0,"y":806.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"10"},{"_action":{"lookTarget":{"_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"overrideAgent":{"_type":"UnityEngine.Transform","_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"$type":"NodeCanvas.Tasks.Actions.LookAt"},"_position":{"x":387.451,"y":809.5859},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"11"},{"_action":{"overrideAgent":{"_type":"UnityEngine.Transform","_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"$type":"NodeCanvas.Tasks.Actions.SetObjectActive"},"_position":{"x":538.0,"y":810.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"12"},{"_action":{"overrideAgent":{"_type":"UnityEngine.Transform","_name":"filthObj","_targetVariableID":"5cdcc082-37fd-4915-acba-ac6bc6d26a6f"},"$type":"NodeCanvas.Tasks.Actions.DestroyGameObject"},"_position":{"x":706.0,"y":810.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"13"},{"_position":{"x":545.8713,"y":380.6311},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"14"},{"_position":{"x":504.0555,"y":514.0567},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"15"},{"_action":{"log":{"_value":"Hello
-    World"},"$type":"NodeCanvas.Tasks.Actions.DebugLogText"},"_position":{"x":621.0685,"y":513.0566},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"16"}],"connections":[{"_sourceNode":{"$ref":"0"},"_targetNode":{"$ref":"1"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"0"},"_targetNode":{"$ref":"14"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"1"},"_targetNode":{"$ref":"2"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"1"},"_targetNode":{"$ref":"5"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"3"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"5"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"5"},"_targetNode":{"$ref":"7"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"7"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"9"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"11"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"13"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"14"},"_targetNode":{"$ref":"15"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"14"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"}],"canvasGroups":[],"localBlackboard":{"_variables":{}},"derivedData":{"repeat":true,"$type":"NodeCanvas.BehaviourTrees.BehaviourTree+DerivedSerializationData"}}'
+  _boundGraphSerialization: '{"type":"NodeCanvas.BehaviourTrees.BehaviourTree","nodes":[{"dynamic":true,"_position":{"x":360.3661,"y":250.7613},"$type":"NodeCanvas.BehaviourTrees.Selector","$id":"0"},{"_position":{"x":66.0,"y":365.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"1"},{"_position":{"x":-143.0,"y":482.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"2"},{"_action":{"layerMask":{"value":64},"radius":{"_value":9.0},"saveObjectsAs":{"_name":"filthObjs","_targetVariableID":"09dfdeba-51c5-45b6-8861-a141a420d044"},"$type":"NodeCanvas.Tasks.Actions.GetOverlapSphereObjects"},"_position":{"x":-209.0,"y":559.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"3"},{"_position":{"x":214.0,"y":465.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"4"},{"_condition":{"theList":{"_name":"filthObjs","_targetVariableID":"09dfdeba-51c5-45b6-8861-a141a420d044"},"_invert":true,"$type":"NodeCanvas.Tasks.Conditions.ListEmptyCT"},"_position":{"x":23.0,"y":600.0},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"5"},{"_action":{"filthTarget":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"filthObjs":{"_name":"filthObjs","_targetVariableID":"09dfdeba-51c5-45b6-8861-a141a420d044"},"$type":"NodeCanvas.Tasks.Actions.GetTopFilthAT"},"_position":{"x":152.0,"y":606.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"6"},{"_condition":{"valueA":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"valueB":{},"_invert":true,"$type":"NodeCanvas.Tasks.Conditions.CheckVariable`1[[UnityEngine.GameObject,
+    UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"_position":{"x":279.0,"y":607.0},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"7"},{"coolDownTime":{"_value":3.0},"coolingStatus":0,"_position":{"x":442.1501,"y":603.706},"$type":"NodeCanvas.BehaviourTrees.Cooldown","$id":"8"},{"_position":{"x":439.6935,"y":755.7275},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"9"},{"_action":{"target":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"speed":{"_value":4.0},"stopDistance":{"_value":2.0},"waitActionFinish":true,"$type":"NodeCanvas.Tasks.Actions.MoveTowards"},"_position":{"x":-40.31624,"y":864.7385},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"10"},{"_action":{"parent":{"_value":1},"clonePosition":{"_name":"myTransform","_targetVariableID":"037eee54-853b-46d9-91a1-f33d9ca93bb0"},"cloneRotation":{},"saveCloneAs":{"_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"overrideAgent":{"_type":"UnityEngine.Transform","_value":2},"$type":"NodeCanvas.Tasks.Actions.InstantiateGameObject"},"_position":{"x":78.66626,"y":865.662},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"11"},{"_action":{"lookTarget":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"overrideAgent":{"_type":"UnityEngine.Transform","_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"$type":"NodeCanvas.Tasks.Actions.LookAt"},"_position":{"x":548.1172,"y":869.2479},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"12"},{"_action":{"overrideAgent":{"_type":"UnityEngine.Transform","_name":"wawerObj","_targetVariableID":"d2ac57a6-3ba8-44fb-bd8a-5cdb25474582"},"$type":"NodeCanvas.Tasks.Actions.SetObjectActive"},"_position":{"x":698.6663,"y":869.662},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"13"},{"_action":{"overrideAgent":{"_type":"UnityEngine.Transform","_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"$type":"NodeCanvas.Tasks.Actions.DestroyGameObject"},"_position":{"x":866.6663,"y":869.662},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"14"},{"_action":{"newPos":{"_name":"RandomPos","_targetVariableID":"7b82434f-6d72-4d0b-8490-899167d3683a"},"$type":"NodeCanvas.Tasks.Actions.SetRandomPosAT"},"_position":{"x":1017.0,"y":873.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"15"},{"_position":{"x":638.9856,"y":411.9414},"$type":"NodeCanvas.BehaviourTrees.Selector","$id":"16"},{"_position":{"x":676.8713,"y":537.6311},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"17"},{"_condition":{"theList":{"_name":"filthObjs","_targetVariableID":"09dfdeba-51c5-45b6-8861-a141a420d044"},"_invert":true,"$type":"NodeCanvas.Tasks.Conditions.ListEmptyCT"},"_position":{"x":577.9856,"y":623.9414},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"18"},{"_action":{"filthTarget":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"filthObjs":{"_name":"filthObjs","_targetVariableID":"09dfdeba-51c5-45b6-8861-a141a420d044"},"$type":"NodeCanvas.Tasks.Actions.GetTopFilthAT"},"_position":{"x":716.0,"y":628.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"19"},{"_action":{"target":{"_name":"filthObj","_targetVariableID":"aa76fbd8-adba-4279-9a2b-3f7c59120644"},"speed":{"_value":3.0},"stopDistance":{"_value":3.0},"$type":"NodeCanvas.Tasks.Actions.MoveTowards"},"_position":{"x":855.0,"y":628.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"20"},{"_position":{"x":1144.0,"y":535.0},"$type":"NodeCanvas.BehaviourTrees.Selector","$id":"21"},{"_position":{"x":1133.986,"y":659.9414},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"22"},{"_condition":{"checkTarget":{"_name":"RandomPos","_targetVariableID":"7b82434f-6d72-4d0b-8490-899167d3683a"},"distance":{"_value":2.0},"$type":"NodeCanvas.Tasks.Conditions.CheckDistanceToGameObject"},"_position":{"x":890.0,"y":752.0},"$type":"NodeCanvas.BehaviourTrees.ConditionNode","$id":"23"},{"_action":{"newPos":{"_name":"RandomPos","_targetVariableID":"7b82434f-6d72-4d0b-8490-899167d3683a"},"$type":"NodeCanvas.Tasks.Actions.SetRandomPosAT"},"_position":{"x":1124.0,"y":752.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"24"},{"_position":{"x":1317.0,"y":670.0},"$type":"NodeCanvas.BehaviourTrees.Sequencer","$id":"25"},{"_action":{"target":{"_name":"RandomPos","_targetVariableID":"7b82434f-6d72-4d0b-8490-899167d3683a"},"speed":{"_value":3.0},"stopDistance":{"_value":1.0},"$type":"NodeCanvas.Tasks.Actions.MoveTowards"},"_position":{"x":1295.0,"y":756.0},"$type":"NodeCanvas.BehaviourTrees.ActionNode","$id":"26"}],"connections":[{"_sourceNode":{"$ref":"0"},"_targetNode":{"$ref":"1"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"0"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"1"},"_targetNode":{"$ref":"2"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"1"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"3"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"5"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"7"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"9"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"11"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"13"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"14"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"9"},"_targetNode":{"$ref":"15"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"17"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"21"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"17"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"17"},"_targetNode":{"$ref":"19"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"17"},"_targetNode":{"$ref":"20"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"21"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"21"},"_targetNode":{"$ref":"25"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"22"},"_targetNode":{"$ref":"23"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"22"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"},{"_sourceNode":{"$ref":"25"},"_targetNode":{"$ref":"26"},"$type":"NodeCanvas.BehaviourTrees.BTConnection"}],"canvasGroups":[],"localBlackboard":{"_variables":{}},"derivedData":{"repeat":true,"$type":"NodeCanvas.BehaviourTrees.BehaviourTree+DerivedSerializationData"}}'
   _boundGraphObjectReferences:
   - {fileID: 0}
   - {fileID: 1983648852}
@@ -5678,7 +5720,7 @@ MonoBehaviour:
     _version: 3.33
     _category: 
     _comments: 
-    _translation: {x: 522, y: -30}
+    _translation: {x: 364, y: 4}
     _zoomFactor: 1
   _firstActivation: 0
   _enableAction: 0
@@ -5866,3 +5908,4 @@ SceneRoots:
   - {fileID: 305234115}
   - {fileID: 1983648852}
   - {fileID: 1937443291}
+  - {fileID: 1982064377}
